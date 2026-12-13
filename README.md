@@ -1,22 +1,22 @@
 ## Just Pleasant Round Glassiness
 
-![main](./.github/readme-images/BlackGlass.png)
+![main](https://raw.githubusercontent.com/SARRAF-5757/BlackGlass/main/.github/readme-images/BlackGlass.png)
 
 ## Nicer PDF Viewer
 
-![pdf image](./.github/readme-images/BG_PDF.png)
+![pdf image](https://raw.githubusercontent.com/SARRAF-5757/BlackGlass/main/.github/readme-images/BG_PDF.png)
 
 ## Transparent Findbar
 
-![findbar image](./.github/readme-images/BG_Findbar.png)
+![findbar image](https://raw.githubusercontent.com/SARRAF-5757/BlackGlass/main/.github/readme-images/BG_Findbar.png)
 
 ## Clean Searchbar
 
-![searchbar image](./.github/readme-images/BG_SearchBar.png)
+![searchbar image](https://raw.githubusercontent.com/SARRAF-5757/BlackGlass/main/.github/readme-images/BG_SearchBar.png)
 
 ## Transparent settings
 
-![Transparent Settings Image](./.github/readme-images/Transparent_Settings.png)
+![Transparent Settings Image](https://raw.githubusercontent.com/SARRAF-5757/BlackGlass/main/.github/readme-images/Transparent_Settings.png)
 
 # Why?
 
@@ -25,7 +25,7 @@ There are a lot of zen browser skins out there but none of them give me all the 
 # What is BlackGlass?
 
 As the name suggests, this theme is designed and maintained to only work with a certain layout and look a certain way. Transparent with dark overlays (sorry light mode fans) with the unified sidebar mode on the right. No other configuration is guaranteed to look good. My goal is to keep the tweaks as minimal as possible (most of them are transparency related) so that it is easy for me to maintain with the changes Zen devs decide to push out.
-I may add some settings toggles through Sine mods in the future (if I feel like it)
+Every tweak can be turned on or off from the mod settings in Sine (see [Settings](#settings)).
 
 # Dependencies
 
@@ -33,7 +33,6 @@ This is not a complete skin. I personally use (well-maintained) zen mods and fee
 
 - [Transparent Zen](https://zen-browser.app/mods/642854b5-88b4-4c40-b256-e035532109df/?q=transparent)
 - [Zen Internet (for transparent websites)](https://addons.mozilla.org/en-US/firefox/addon/zen-internet/)
-- [No Top Sites](https://zen-browser.app/mods/e122b5d9-d385-4bf8-9971-e137809097d0/?updated=desc)
 - [Better CtrlTab Panel](https://zen-browser.app/mods/72f8f48d-86b9-4487-acea-eb4977b18f21/?q=better+c)
 - [Bookmark Toolbar Tweaks](https://zen-browser.app/mods/ea1a5ace-f698-4b45-ab88-6e8bd3a563f0/?q=Bookmark)
 - [Quietify (nice media playing indicator)](https://zen-browser.app/mods/fd24f832-a2e6-4ce9-8b19-7aa888eb7f8e/?q=quietif)
@@ -57,9 +56,9 @@ This is not a complete skin. I personally use (well-maintained) zen mods and fee
 - [x] Auto hiding top section (above the URL bar)
 - [x] Refine transparent settings page(s)
 - [ ] Redesign the Ctrl-Tab panel (the mod's design is kinda ugly)
-- [ ] Add Sine config support (everything below will be implemented after config support is added, giving the user a choice)
-- [ ] Hide back-forward buttons to remove mod dependency
-- [ ] Bake no top sites into BlackGlass
+- [x] Add Sine config support
+- [x] Hide back-forward buttons to remove mod dependency
+- [x] Bake no top sites into BlackGlass
 - [ ] Publish on Sine
 
 ### Credits

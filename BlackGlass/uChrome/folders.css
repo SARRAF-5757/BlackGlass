@@ -1,92 +1,97 @@
-/* ------------------- Folder Structure & Geometry ------------------- */
-zen-folder {
-  position: relative;
+/* ------------------- Nested Subfolder Indent ------------------- */
+@media -moz-pref("uc.blackglass.folders.indent") {
+  zen-folder zen-folder {
+    margin-left: 18px !important;
+  }
 }
 
-/* Specific Margin for Nested Subfolders */
-zen-folder zen-folder {
-  margin-left: 18px !important;
-}
+/* ------------------- Folder / Group Label Glass ------------------- */
+@media -moz-pref("uc.blackglass.folders.label-glass") {
+  .tab-group-label-container::before {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+    box-shadow: 0 0px 3px transparent !important;
+    border-radius: 13px !important;
+    transition:
+      background-color 0.3s ease,
+      box-shadow 0.3s ease !important;
+  }
 
-/* ------------------- Default Group Button ------------------- */
-.tab-group-label-container::before {
-  background-color: rgba(0, 0, 0, 0.3) !important;
-  box-shadow: 0 0px 3px transparent !important;
-  border-radius: 13px !important;
-  transition:
-    background-color 0.3s ease,
-    box-shadow 0.3s ease !important;
-}
-
-/* Hover effect */
-.tab-group-label-container:hover::before {
-  background-color: rgba(0, 0, 0, 0.45) !important;
-  box-shadow: 0 0px 3px rgba(0, 0, 0, 0.55) !important;
+  .tab-group-label-container:hover::before {
+    background-color: rgba(0, 0, 0, 0.45) !important;
+    box-shadow: 0 0px 3px rgba(0, 0, 0, 0.55) !important;
+  }
 }
 
 /* ------------------- Vertical Bar for Tab Group (Tree Line) ------------------- */
-.tab-group-container {
-  position: relative;
-}
+@media -moz-pref("uc.blackglass.folders.tree-line") {
+  .tab-group-container {
+    position: relative;
+  }
 
-.tab-group-container::after {
-  content: "";
-  position: absolute;
-  top: 2px;
-  left: 7px;
-  bottom: 8px;
-  width: 4px;
-  opacity: 0.5;
-  border-radius: 5px;
-  background: rgba(255, 255, 255, 0.1);
-  transition:
-    background 0.3s ease,
-    transform 0.2s ease;
+  .tab-group-container::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 7px;
+    bottom: 8px;
+    width: 4px;
+    opacity: 0.5;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    transition:
+      background 0.3s ease,
+      transform 0.2s ease;
+  }
 }
 
 /* ------------------- Zen Folder Background (Card Envelope) ------------------- */
-/* Background layer pseudo-element */
-zen-folder::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 16px;
-  background-color: rgba(0, 0, 0, 0.15);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  pointer-events: none;
-  z-index: -1;
-}
+@media -moz-pref("uc.blackglass.folders.cards") {
+  zen-folder {
+    position: relative;
+  }
 
-/* ------------------- Background Visibility ------------------- */
-/* Show background for Top-Level folders when expanded or active */
-zen-folder:not(zen-folder zen-folder):has(> .tab-group-label-container label[aria-expanded="true"])::before,
-zen-folder:not(zen-folder zen-folder)[hasactivetab]::before,
-zen-folder:not(zen-folder zen-folder)[folder-active="true"]::before {
-  opacity: 1 !important;
-}
+  /* Background layer pseudo-element */
+  zen-folder::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    background-color: rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: -1;
+  }
 
-/* Show background for Subfolders ONLY when expanded */
-zen-folder zen-folder:has(> .tab-group-label-container label[aria-expanded="true"])::before {
-  opacity: 1 !important;
-}
+  /* Show background for Top-Level folders when expanded or active */
+  zen-folder:not(zen-folder zen-folder):has(> .tab-group-label-container label[aria-expanded="true"])::before,
+  zen-folder:not(zen-folder zen-folder)[hasactivetab]::before,
+  zen-folder:not(zen-folder zen-folder)[folder-active="true"]::before {
+    opacity: 1 !important;
+  }
 
-/* ------------------- Pinned Tabs in Folders ------------------- */
-zen-folder .tabbrowser-tab[pinned] .tab-background {
-  background-color: transparent !important;
-  box-shadow: none !important;
-  transition:
-    background-color 0.3s ease,
-    box-shadow 0.3s ease !important;
-}
+  /* Show background for Subfolders ONLY when expanded */
+  zen-folder zen-folder:has(> .tab-group-label-container label[aria-expanded="true"])::before {
+    opacity: 1 !important;
+  }
 
-zen-folder .tabbrowser-tab[pinned]:hover .tab-background {
-  background-color: rgba(0, 0, 0, 0.45) !important;
-  box-shadow: 0 0 3px rgba(0, 0, 0, 0.55) !important;
-}
+  /* Pinned tabs sit directly on the folder card */
+  zen-folder .tabbrowser-tab[pinned] .tab-background {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    transition:
+      background-color 0.3s ease,
+      box-shadow 0.3s ease !important;
+  }
 
-zen-folder .tabbrowser-tab[pinned][selected] .tab-background,
-zen-folder .tabbrowser-tab[pinned][visuallyselected] .tab-background {
-  background-color: rgba(0, 0, 0, 0.4) !important;
-  box-shadow: 0 0 3px rgba(0, 0, 0, 0.55) !important;
+  zen-folder .tabbrowser-tab[pinned]:hover .tab-background {
+    background-color: rgba(0, 0, 0, 0.45) !important;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.55) !important;
+  }
+
+  zen-folder .tabbrowser-tab[pinned][selected] .tab-background,
+  zen-folder .tabbrowser-tab[pinned][visuallyselected] .tab-background {
+    background-color: rgba(0, 0, 0, 0.4) !important;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.55) !important;
+  }
 }

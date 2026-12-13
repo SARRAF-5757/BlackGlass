@@ -1,30 +1,36 @@
-/* Centered Urlbar and Searchbar */
-#urlbar-input {
-  text-align: center !important;
+/* ------------------- Centered URL Bar Text ------------------- */
+@media -moz-pref("uc.blackglass.urlbar.centered") {
+  #urlbar-input {
+    text-align: center !important;
+  }
 }
 
-/* Change background color to dark glass */
-/*.urlbar-background {
-  background-color: rgba(0, 0, 0, 0.25) !important;
-  box-shadow: 0 0 3px rgba(0, 0, 0, 0.15) !important;
+/* ------------------- Dark Glass URL Bar ------------------- */
+@media -moz-pref("uc.blackglass.urlbar.glass") {
+  .urlbar-background {
+    background-color: rgba(0, 0, 0, 0.25) !important;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.15) !important;
+  }
+
+  #urlbar:hover > .urlbar-background {
+    background-color: rgba(0, 0, 0, 0.35) !important;
+  }
 }
 
-#urlbar:hover > .urlbar-background {
-  background-color: rgba(0, 0, 0, 0.35) !important;
-}*/
-
-/* hide firefox container extension icon */
-#pageAction-urlbar-_testpilot-containers {
-  display: none !important;
-}
-
-/* no top site */
-#urlbar {
-  &:not([usertyping], [searchmode]) > .urlbarView {
+/* ------------------- Hide Containers Extension Icon ------------------- */
+@media -moz-pref("uc.blackglass.urlbar.hide-containers-icon") {
+  #pageAction-urlbar-_testpilot-containers {
     display: none !important;
   }
-  #urlbar-results div.urlbarView-row[row-selectable][type="top_site"] {
-    & {
+}
+
+/* ------------------- No Top Sites ------------------- */
+@media -moz-pref("uc.blackglass.urlbar.no-top-sites") {
+  #urlbar {
+    &:not([usertyping], [searchmode]) > .urlbarView {
+      display: none !important;
+    }
+    #urlbar-results div.urlbarView-row[row-selectable][type="top_site"] {
       display: none !important;
     }
   }

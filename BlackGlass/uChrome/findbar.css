@@ -1,100 +1,105 @@
 /* ---------------------- Zen Findbar Styling ---------------------- */
 
-findbar {
-  position: absolute !important;
-  align-self: center !important;
-
-  width: 500px !important;
-  min-height: 75px !important;
-  height: auto !important;
-  bottom: 10px !important;
-  right: 10px !important;
-  left: auto !important;
-
-  opacity: 1 !important;
-  border: none !important;
-  border-top: unset !important;
-  border-radius: 12px !important;
-  background: color-mix(in srgb, var(--zen-primary-color) 6%, #030303c7) !important;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55) !important;
-  padding: 6px 10px !important;
-
-  /* Hardware-accelerated GPU transitions */
-  will-change: transform, opacity;
-  transition:
-    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-    opacity 0.25s ease !important;
-
-  /* Container flex layout */
-  & .findbar-container {
-    display: flex !important;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center !important;
-    position: relative !important;
-    min-height: fit-content !important;
-    height: auto !important;
-    max-height: unset !important;
-    gap: 6px;
-    opacity: 1 !important;
-  }
-
-  /* First row: Textbox and navigation buttons */
-  & .findbar-textbox-wrapper,
-  & .findbar-container > :first-child {
-    display: flex !important;
-    flex-basis: 100% !important;
-    order: -2 !important;
-    margin: 0 !important;
-    padding: 2px !important;
-    overflow-x: hidden !important;
-
-    & .findbar-textbox {
-      flex-grow: 1 !important;
-      width: auto !important;
-      max-width: 100% !important;
-      min-width: 0 !important;
-      margin-right: 8px !important;
-    }
-
-    & .findbar-find-previous {
-      order: 1 !important;
-    }
-
-    & .findbar-find-next {
-      order: 2 !important;
-      align-self: center !important;
-    }
-  }
-
-  /* Close button */
-  & .findbar-closebutton {
-    display: flex !important;
-    height: 24px !important;
-    width: 24px !important;
-    justify-self: center !important;
+@media -moz-pref("uc.blackglass.findbar.floating") {
+  findbar {
+    position: absolute !important;
     align-self: center !important;
-    padding: 2px !important;
+
+    width: 500px !important;
+    min-height: 75px !important;
+    height: auto !important;
+    bottom: 10px !important;
+    right: 10px !important;
+    left: auto !important;
+
+    opacity: 1 !important;
+    border: none !important;
+    border-top: unset !important;
+    border-radius: 12px !important;
+    background: color-mix(in srgb, var(--zen-primary-color) 6%, #030303c7) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55) !important;
+    padding: 6px 10px !important;
+
+    /* Hardware-accelerated GPU transitions */
+    will-change: transform, opacity;
+    transition:
+      transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 0.25s ease !important;
+
+    /* Container flex layout */
+    & .findbar-container {
+      display: flex !important;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center !important;
+      position: relative !important;
+      min-height: fit-content !important;
+      height: auto !important;
+      max-height: unset !important;
+      gap: 6px;
+      opacity: 1 !important;
+    }
+
+    /* First row: Textbox and navigation buttons */
+    & .findbar-textbox-wrapper,
+    & .findbar-container > :first-child {
+      display: flex !important;
+      flex-basis: 100% !important;
+      order: -2 !important;
+      margin: 0 !important;
+      padding: 2px !important;
+      overflow-x: hidden !important;
+
+      & .findbar-textbox {
+        flex-grow: 1 !important;
+        width: auto !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        margin-right: 8px !important;
+      }
+
+      & .findbar-find-previous {
+        order: 1 !important;
+      }
+
+      & .findbar-find-next {
+        order: 2 !important;
+        align-self: center !important;
+      }
+    }
+
+    /* Close button */
+    & .findbar-closebutton {
+      display: flex !important;
+      height: 24px !important;
+      width: 24px !important;
+      justify-self: center !important;
+      align-self: center !important;
+      padding: 2px !important;
+    }
+
+    /* Matches counter */
+    & .found-matches {
+      order: -1 !important;
+      justify-content: center !important;
+      text-align: center !important;
+    }
   }
 
-  /* Matches counter */
-  & .found-matches {
-    order: -1 !important;
-    justify-content: center !important;
-    text-align: center !important;
+  /* Slide in from bottom when opening */
+  findbar[hidden="true"],
+  findbar[hidden] {
+    opacity: 0 !important;
+    transform: translateY(12px) !important;
+    pointer-events: none !important;
   }
 }
 
-/* Slide in from bottom when opening */
-findbar[hidden="true"],
-findbar[hidden] {
-  opacity: 0 !important;
-  transform: translateY(12px) !important;
-  pointer-events: none !important;
-}
-
-/* Hide the "Match Diacritics" checkbox cleanly without layout overhead */
-.findbar-match-diacritics,
-checkbox[anonid="find-match-diacritics"] {
-  display: none !important;
+/* ------------------- Hide "Match Diacritics" ------------------- */
+@media -moz-pref("uc.blackglass.findbar.hide-diacritics") {
+  /* Hide the "Match Diacritics" checkbox cleanly without layout overhead */
+  .findbar-match-diacritics,
+  checkbox[anonid="find-match-diacritics"] {
+    display: none !important;
+  }
 }

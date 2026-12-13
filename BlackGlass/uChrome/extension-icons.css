@@ -1,20 +1,35 @@
-/* dark reader */
-[label="Dark Reader"] image {
-  list-style-image: url("../images/darkReader.png") !important;
+/* ------------------- Custom Extension Icons ------------------- */
+@media -moz-pref("uc.blackglass.extensions.custom-icons") {
+  /* dark reader */
+  [label="Dark Reader"] image {
+    list-style-image: url("../images/darkReader.png") !important;
+  }
+
+  /* zen internet */
+  [label="Zen Internet"] image {
+    list-style-image: url("../images/transparent-zen.png") !important;
+  }
+
+  /* transparent zen */
+  [label="Transparent Zen"] image {
+    list-style-image: url("../images/transparentZen.png") !important;
+  }
+
+  /* Bitwarden */
+  [label="Bitwarden"] image {
+    list-style-image: url("../images/bitwarden.png") !important;
+  }
 }
 
-/* zen internet */
-[label="Zen Internet"] image {
-  list-style-image: url("../images/transparent-zen.png") !important;
-}
+/* ------------------- Extensions Menu Glass ------------------- */
+@media -moz-pref("uc.blackglass.extensions.overflow-glass") {
+  .unified-extensions-item-action-button {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+    box-shadow: 0 0px 3px transparent !important;
 
-/* transparent zen */
-[label="Transparent Zen"] image {
-  list-style-image: url("../images/transparentZen.png") !important;
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.55) !important;
+      border: none !important;
+    }
+  }
 }
-
-/* Bitwarden */
-[label="Bitwarden"] image {
-  list-style-image: url("../images/bitwarden.png") !important;
-}
-

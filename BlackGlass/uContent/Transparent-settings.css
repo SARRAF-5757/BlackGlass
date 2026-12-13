@@ -1,258 +1,262 @@
 /* Scope all settings styling exclusively to about: pages */
 @-moz-document url-prefix("about:preferences"), url-prefix("about:addons"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles") {
-  /*!------------------ General Background Transparency -------------------*/
-  :root {
-    --zen-colors-tertiary: transparent !important;
-    --zen-settings-secondary-background: transparent !important;
-  }
-
-  #preferences-root,
-  #search-container,
-  .sticky-container,
-  .info-box-container,
-  .container {
-    background-color: transparent !important;
-    border: none !important;
-  }
-
-  /*!------------------------------ Cleanup -------------------------------*/
-
-  /* hide ugly blue card and useless text shown by container tab */
-  .extension-controlled-message-bar {
-    display: none !important;
-  }
-
-  /* remove the white divider line above extensions and themes */
-  .primary-nav-group + hr,
-  #secondary-nav-group ~ hr,
-  hr {
-    display: none !important;
-  }
-
-  /*!----------------------------- Styling --------------------------------*/
-  /* card-like backgrounds*/
-  moz-card,
-  groupbox:not(:has(moz-card)),
-  .primary-nav-group,
-  .sidebar-footer-link,
-  .page-nav-heading-wrapper,
-  .moz-page-nav-link {
-    background-color: rgba(0, 0, 0, 0.35) !important;
-    border-radius: 14px !important;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
-    padding: 12px !important;
-    border: none !important;
-  }
-
-  /* inputs and searchbars */
-  input#input.with-icon {
-    background-color: rgba(0, 0, 0, 0.5) !important;
-    border: none !important;
-    border-radius: 8px !important;
-
-    &:focus {
-      outline: 2px solid rgba(100, 100, 100, 0.2) !important;
+  @media -moz-pref("uc.blackglass.content.transparent-settings") {
+    /*!------------------ General Background Transparency -------------------*/
+    :root {
+      --zen-colors-tertiary: transparent !important;
+      --zen-settings-secondary-background: transparent !important;
     }
-  }
 
-  /* buttons, dropdown menus and input boxes */
-  menulist,
-  select,
-  select#input,
-  .select-wrapper,
-  moz-select,
-  .picker-item.image-item,
-  button:not(.button-link, .toggle-button, [id="input"], .panel-trigger, .category, [role="menuitem"], [role="tab"]) {
-    background-color: rgba(0, 0, 0, 0.35) !important;
-    border-radius: 8px !important;
-    padding: 4px 8px !important;
-    border: none !important;
-    color: #ffffff !important;
-    transition: background-color 0.15s ease !important;
-  }
+    #preferences-root,
+    #search-container,
+    .sticky-container,
+    .info-box-container,
+    .container {
+      background-color: transparent !important;
+      border: none !important;
+    }
 
-  .select-wrapper select,
-  .select-wrapper select#input {
-    background-color: transparent !important;
-    border: none !important;
-    border-radius: 8px !important;
-  }
+    /*!------------------------------ Cleanup -------------------------------*/
 
-  select option,
-  menulist menupopup menuitem {
-    background-color: #222226 !important;
-    color: #ffffff !important;
-  }
+    /* hide ugly blue card and useless text shown by container tab */
+    .extension-controlled-message-bar {
+      display: none !important;
+    }
 
-  /* Sine Marketplace buttons & Sine buttons */
-  button.sineMarketplaceItemButton,
-  .sineMarketplaceItemButton,
-  button.auto-update-toggle,
-  .auto-update-toggle,
-  button[class*="sine"],
-  [class*="sine"] button,
-  button[id*="sine"],
-  [id*="sine"] button {
-    background-color: rgba(0, 0, 0, 0.35) !important;
-    border-radius: 8px !important;
-    border: none !important;
-    color: #ffffff !important;
-    transition: background-color 0.15s ease !important;
-  }
+    /* remove the white divider line above extensions and themes */
+    .primary-nav-group + hr,
+    #secondary-nav-group ~ hr,
+    hr {
+      display: none !important;
+    }
 
-  button.sineMarketplaceItemButton *,
-  .sineMarketplaceItemButton * {
-    color: #ffffff !important;
-  }
+    /*!----------------------------- Styling --------------------------------*/
+    /* card-like backgrounds*/
+    moz-card,
+    groupbox:not(:has(moz-card)),
+    .primary-nav-group,
+    .sidebar-footer-link,
+    .page-nav-heading-wrapper,
+    .moz-page-nav-link {
+      background-color: rgba(0, 0, 0, 0.35) !important;
+      border-radius: 14px !important;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+      padding: 12px !important;
+      border: none !important;
+    }
 
-  /* Sine Auto-update toggle buttons (white text & fix repeating icons) */
-  button.auto-update-toggle,
-  .auto-update-toggle {
-    color: #ffffff !important;
-    background-repeat: no-repeat !important;
-    background-position: center !important;
-    mask-repeat: no-repeat !important;
-    mask-position: center !important;
-    -webkit-mask-repeat: no-repeat !important;
-    -webkit-mask-position: center !important;
-  }
+    /* inputs and searchbars */
+    input#input.with-icon {
+      background-color: rgba(0, 0, 0, 0.5) !important;
+      border: none !important;
+      border-radius: 8px !important;
 
-  button.auto-update-toggle *,
-  .auto-update-toggle *,
-  button.auto-update-toggle span,
-  .auto-update-toggle span,
-  button.auto-update-toggle label,
-  .auto-update-toggle label,
-  button.auto-update-toggle .button-text,
-  .auto-update-toggle .button-text {
-    color: #ffffff !important;
-    fill: #ffffff !important;
-  }
+      &:focus {
+        outline: 2px solid rgba(100, 100, 100, 0.2) !important;
+      }
+    }
 
-  button.auto-update-toggle image,
-  .auto-update-toggle image,
-  button.auto-update-toggle .button-icon,
-  .auto-update-toggle .button-icon,
-  button.auto-update-toggle::before,
-  .auto-update-toggle::before,
-  button.auto-update-toggle::after,
-  .auto-update-toggle::after {
-    background-repeat: no-repeat !important;
-    background-position: center !important;
-    mask-repeat: no-repeat !important;
-    mask-position: center !important;
-    -webkit-mask-repeat: no-repeat !important;
-    -webkit-mask-position: center !important;
-  }
+    /* buttons, dropdown menus and input boxes */
+    menulist,
+    select,
+    select#input,
+    .select-wrapper,
+    moz-select,
+    .picker-item.image-item,
+    button:not(.button-link, .toggle-button, [id="input"], .panel-trigger, .category, [role="menuitem"], [role="tab"]) {
+      background-color: rgba(0, 0, 0, 0.35) !important;
+      border-radius: 8px !important;
+      padding: 4px 8px !important;
+      border: none !important;
+      color: #ffffff !important;
+      transition: background-color 0.15s ease !important;
+    }
 
-  /* moz-button transparency & rounded corners */
-  moz-button:not(:hover),
-  moz-button button#main-button:not(:hover) {
-    --button-background-color: transparent !important;
-    --button-background-color-default: transparent !important;
-    --button-background-color-ghost: transparent !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    border-radius: 8px !important;
-    border: none !important;
-  }
+    .select-wrapper select,
+    .select-wrapper select#input {
+      background-color: transparent !important;
+      border: none !important;
+      border-radius: 8px !important;
+    }
 
-  moz-button:not(:hover)::part(button),
-  moz-button:not(:hover) .button-background,
-  span[part="button"]:not(:hover),
-  span.button-background:not(:hover) {
-    background: transparent !important;
-    background-color: transparent !important;
-    border-radius: 8px !important;
-    transition: background-color 0.15s ease !important;
-  }
+    select option,
+    menulist menupopup menuitem {
+      background-color: #222226 !important;
+      color: #ffffff !important;
+    }
 
-  moz-button,
-  moz-button button#main-button {
-    border-radius: 8px !important;
-    border: none !important;
-  }
+    /* Sine Marketplace buttons & Sine buttons */
+    button.sineMarketplaceItemButton,
+    .sineMarketplaceItemButton,
+    button.auto-update-toggle,
+    .auto-update-toggle,
+    button[class*="sine"],
+    [class*="sine"] button,
+    button[id*="sine"],
+    [id*="sine"] button {
+      background-color: rgba(0, 0, 0, 0.35) !important;
+      border-radius: 8px !important;
+      border: none !important;
+      color: #ffffff !important;
+      transition: background-color 0.15s ease !important;
+    }
 
-  /* Hover state: noticeably more transparent black with rounded corners */
-  button:not(.button-link, .toggle-button, [id="input"], .panel-trigger, .category, [role="menuitem"], [role="tab"]):hover,
-  button:not(.button-link):not(.toggle-button):not([id="input"]):not(.panel-trigger):not(.category):not([role="menuitem"]):not([role="tab"]):hover,
-  button:hover:not(.button-link, .toggle-button, [id="input"], .panel-trigger, .category, [role="menuitem"], [role="tab"]),
-  select:hover,
-  select#input:hover,
-  menulist:hover,
-  .select-wrapper:hover,
-  moz-select:hover,
-  moz-select::part(select):hover,
-  moz-select:hover::part(select),
-  moz-button:hover::part(button),
-  moz-button::part(button):hover,
-  moz-button:hover .button-background,
-  span[part="button"]:hover,
-  span.button-background:hover,
-  span.button-background.labelled:hover,
-  moz-button:hover span[part="button"],
-  button.sineMarketplaceItemButton:hover,
-  .sineMarketplaceItemButton:hover,
-  button.auto-update-toggle:hover,
-  .auto-update-toggle:hover,
-  button[class*="sine"]:hover,
-  [class*="sine"] button:hover,
-  button[id*="sine"]:hover,
-  [id*="sine"] button:hover,
-  #sineMods button:hover,
-  #sineMarketplace button:hover,
-  .picker-item:hover,
-  .image-item:hover {
-    background: rgba(0, 0, 0, 0.08) !important;
-    background-color: rgba(0, 0, 0, 0.08) !important;
-    border-radius: 8px !important;
-  }
+    button.sineMarketplaceItemButton *,
+    .sineMarketplaceItemButton * {
+      color: #ffffff !important;
+    }
 
-  .select-wrapper:hover select,
-  .select-wrapper:hover select#input {
-    background: transparent !important;
-    background-color: transparent !important;
-    border-radius: 8px !important;
-  }
+    /* Sine Auto-update toggle buttons (white text & fix repeating icons) */
+    button.auto-update-toggle,
+    .auto-update-toggle {
+      color: #ffffff !important;
+      background-repeat: no-repeat !important;
+      background-position: center !important;
+      mask-repeat: no-repeat !important;
+      mask-position: center !important;
+      -webkit-mask-repeat: no-repeat !important;
+      -webkit-mask-position: center !important;
+    }
 
-  button[role="tab"][selected=""],
-  button[role="tab"][aria-selected="true"],
-  .picker-item.image-item[checked=""],
-  .picker-item.image-item[aria-checked="true"] {
-    background-color: rgba(0, 0, 0, 0.08) !important;
-    border-radius: 8px !important;
+    button.auto-update-toggle *,
+    .auto-update-toggle *,
+    button.auto-update-toggle span,
+    .auto-update-toggle span,
+    button.auto-update-toggle label,
+    .auto-update-toggle label,
+    button.auto-update-toggle .button-text,
+    .auto-update-toggle .button-text {
+      color: #ffffff !important;
+      fill: #ffffff !important;
+    }
+
+    button.auto-update-toggle image,
+    .auto-update-toggle image,
+    button.auto-update-toggle .button-icon,
+    .auto-update-toggle .button-icon,
+    button.auto-update-toggle::before,
+    .auto-update-toggle::before,
+    button.auto-update-toggle::after,
+    .auto-update-toggle::after {
+      background-repeat: no-repeat !important;
+      background-position: center !important;
+      mask-repeat: no-repeat !important;
+      mask-position: center !important;
+      -webkit-mask-repeat: no-repeat !important;
+      -webkit-mask-position: center !important;
+    }
+
+    /* moz-button transparency & rounded corners */
+    moz-button:not(:hover),
+    moz-button button#main-button:not(:hover) {
+      --button-background-color: transparent !important;
+      --button-background-color-default: transparent !important;
+      --button-background-color-ghost: transparent !important;
+      background: transparent !important;
+      background-color: transparent !important;
+      border-radius: 8px !important;
+      border: none !important;
+    }
+
+    moz-button:not(:hover)::part(button),
+    moz-button:not(:hover) .button-background,
+    span[part="button"]:not(:hover),
+    span.button-background:not(:hover) {
+      background: transparent !important;
+      background-color: transparent !important;
+      border-radius: 8px !important;
+      transition: background-color 0.15s ease !important;
+    }
+
+    moz-button,
+    moz-button button#main-button {
+      border-radius: 8px !important;
+      border: none !important;
+    }
+
+    /* Hover state: noticeably more transparent black with rounded corners */
+    button:not(.button-link, .toggle-button, [id="input"], .panel-trigger, .category, [role="menuitem"], [role="tab"]):hover,
+    button:not(.button-link):not(.toggle-button):not([id="input"]):not(.panel-trigger):not(.category):not([role="menuitem"]):not([role="tab"]):hover,
+    button:hover:not(.button-link, .toggle-button, [id="input"], .panel-trigger, .category, [role="menuitem"], [role="tab"]),
+    select:hover,
+    select#input:hover,
+    menulist:hover,
+    .select-wrapper:hover,
+    moz-select:hover,
+    moz-select::part(select):hover,
+    moz-select:hover::part(select),
+    moz-button:hover::part(button),
+    moz-button::part(button):hover,
+    moz-button:hover .button-background,
+    span[part="button"]:hover,
+    span.button-background:hover,
+    span.button-background.labelled:hover,
+    moz-button:hover span[part="button"],
+    button.sineMarketplaceItemButton:hover,
+    .sineMarketplaceItemButton:hover,
+    button.auto-update-toggle:hover,
+    .auto-update-toggle:hover,
+    button[class*="sine"]:hover,
+    [class*="sine"] button:hover,
+    button[id*="sine"]:hover,
+    [id*="sine"] button:hover,
+    #sineMods button:hover,
+    #sineMarketplace button:hover,
+    .picker-item:hover,
+    .image-item:hover {
+      background: rgba(0, 0, 0, 0.08) !important;
+      background-color: rgba(0, 0, 0, 0.08) !important;
+      border-radius: 8px !important;
+    }
+
+    .select-wrapper:hover select,
+    .select-wrapper:hover select#input {
+      background: transparent !important;
+      background-color: transparent !important;
+      border-radius: 8px !important;
+    }
+
+    button[role="tab"][selected=""],
+    button[role="tab"][aria-selected="true"],
+    .picker-item.image-item[checked=""],
+    .picker-item.image-item[aria-checked="true"] {
+      background-color: rgba(0, 0, 0, 0.08) !important;
+      border-radius: 8px !important;
+    }
   }
 }
 
 /*!----------------- Other settings Pages --------------------*/
 @-moz-document url-prefix("about:config"), url-prefix("about:addons"), url-prefix("about:support"), url-prefix("about:profiles") {
-  html,
-  table,
-  #toolbar,
-  .action-box,
-  .main-heading,
-  .main-search {
-    background-color: transparent !important;
-    border: none !important;
-  }
+  @media -moz-pref("uc.blackglass.content.transparent-settings") {
+    html,
+    table,
+    #toolbar,
+    .action-box,
+    .main-heading,
+    .main-search {
+      background-color: transparent !important;
+      border: none !important;
+    }
 
-  /* extension cards for about:addons */
-  .card {
-    background-color: rgba(0, 0, 0, 0.35) !important;
-    border: none !important;
-    box-shadow: none !important;
-  }
-  .card:hover {
-    background-color: rgba(0, 0, 0, 0.45) !important;
-  }
-  .card[active="true"] {
-    background-color: rgba(0, 0, 0, 0.5) !important;
-  }
+    /* extension cards for about:addons */
+    .card {
+      background-color: rgba(0, 0, 0, 0.35) !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+    .card:hover {
+      background-color: rgba(0, 0, 0, 0.45) !important;
+    }
+    .card[active="true"] {
+      background-color: rgba(0, 0, 0, 0.5) !important;
+    }
 
-  /* search boxes for about:config and about:addons */
-  #about-config-search,
-  input[type="search"] {
-    background-color: rgba(0, 0, 0, 0.5) !important;
-    border: none !important;
+    /* search boxes for about:config and about:addons */
+    #about-config-search,
+    input[type="search"] {
+      background-color: rgba(0, 0, 0, 0.5) !important;
+      border: none !important;
+    }
   }
 }

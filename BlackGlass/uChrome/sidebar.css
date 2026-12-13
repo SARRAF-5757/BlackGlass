@@ -1,24 +1,33 @@
-/* Auto hide sidebar top buttons */
-#zen-sidebar-top-buttons {
-  transition: margin-top 0.2s ease-in-out !important;
-  margin-top: 0 !important;
-  padding-top: 4px !important;
+/* ------------------- Auto-hide Sidebar Top Buttons ------------------- */
+@media -moz-pref("uc.blackglass.sidebar.autohide-top-buttons") {
+  #zen-sidebar-top-buttons {
+    transition: margin-top 0.2s ease-in-out !important;
+    margin-top: 0 !important;
+    padding-top: 4px !important;
+  }
+
+  /* hide when not hovered */
+  #zen-sidebar-top-buttons:not(:hover):not(:focus-within):not(:has([open="true"])) {
+    margin-top: -30px !important;
+    margin-bottom: 0 !important;
+  }
+
+  #zen-sidebar-icons-wrapper,
+  #home-button {
+    transition: opacity 0.4s ease-in-out !important;
+  }
+
+  /* reveal on hovering the searchbar as well */
+  #navigator-toolbox:has(#urlbar-container:hover) #zen-sidebar-top-buttons {
+    margin-top: 0 !important;
+  }
 }
 
-/* hide when not hovered */
-#zen-sidebar-top-buttons:not(:hover):not(:focus-within):not(:has([open="true"])) {
-  margin-top: -30px !important;
-  margin-bottom: 0 !important;
+/* ------------------- Hide Back/Forward Buttons ------------------- */
+@media -moz-pref("uc.blackglass.sidebar.hide-nav-buttons") {
+  #zen-sidebar-top-buttons-separator,
+  #back-button,
+  #forward-button {
+    display: none !important;
+  }
 }
-
-#zen-sidebar-icons-wrapper,
-#home-button {
-  transition: opacity 0.4s ease-in-out !important;
-}
-
-/* reveal on hovering the searchbar as well */
-#navigator-toolbox:has(#urlbar-container:hover) #zen-sidebar-top-buttons {
-  margin-top: 0 !important;
-}
-
-

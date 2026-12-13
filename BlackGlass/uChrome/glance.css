@@ -1,17 +1,20 @@
-/* Move Glance buttons to the right */
-.zen-glance-sidebar-container {
-  position: fixed !important;
-  right: 0 !important;
-  top: 0 !important;
+/* ------------------- Glance Buttons on the Right ------------------- */
+@media -moz-pref("uc.blackglass.glance.right") {
+  .zen-glance-sidebar-container {
+    position: fixed !important;
+    right: 0 !important;
+    top: 0 !important;
+  }
 }
 
-/* Fade buttons when not hovered */
-.zen-glance-sidebar-container > toolbarbutton {
-  opacity: 0.2 !important;
-  transition: opacity 0.15s ease-in-out !important;
-}
+/* ------------------- Fade Glance Buttons When Not Hovered ------------------- */
+@media -moz-pref("uc.blackglass.glance.fade") {
+  .zen-glance-sidebar-container > toolbarbutton {
+    opacity: 0.2 !important;
+    transition: opacity 0.15s ease-in-out !important;
+  }
 
-.zen-glance-sidebar-container > toolbarbutton:hover {
-  opacity: 1 !important;
+  .zen-glance-sidebar-container > toolbarbutton:hover {
+    opacity: 1 !important;
+  }
 }
-
