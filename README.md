@@ -77,6 +77,7 @@ Every feature has its own toggle in the Sine settings dialog. Features marked *o
 | Glance | Move the Glance buttons to the right | off |
 | Glance | Fade the Glance buttons until you hover them | off |
 | Extensions | Custom icons for Dark Reader, Zen Internet, Transparent Zen and Bitwarden | on |
+| Extensions | Glass backgrounds in the extensions menu (only enable when pinned above Essentials) | off |
 | Pages | Transparent settings pages | on |
 | Pages | Transparent PDF viewer | on |
 

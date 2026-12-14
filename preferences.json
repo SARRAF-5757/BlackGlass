@@ -148,6 +148,12 @@
     "label": "Custom icons for Dark Reader, Zen Internet, Transparent Zen and Bitwarden",
     "defaultValue": true
   },
+  {
+    "type": "checkbox",
+    "property": "uc.blackglass.extensions.overflow-glass",
+    "label": "Glass backgrounds in the extensions menu (Only enable when pinned above essentials)",
+    "defaultValue": false
+  },
   {"type": "separator", "label": "Pages"},
   {
     "type": "checkbox",

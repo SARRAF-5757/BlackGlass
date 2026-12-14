@@ -20,3 +20,17 @@
     list-style-image: url("../images/bitwarden.png") !important;
   }
 }
+
+/* ------------------- Extensions Menu Glass ------------------- */
+/* Only meant for when extensions are pinned above Essentials */
+@media -moz-pref("uc.blackglass.extensions.overflow-glass") {
+  .unified-extensions-item-action-button {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+    box-shadow: 0 0px 3px transparent !important;
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.55) !important;
+      border: none !important;
+    }
+  }
+}
