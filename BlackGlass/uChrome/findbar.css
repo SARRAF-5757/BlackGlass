@@ -95,6 +95,30 @@
   }
 }
 
+/* ------------------- Hide "Highlight All" ------------------- */
+@media -moz-pref("uc.blackglass.findbar.hide-highlight") {
+  .findbar-highlight,
+  checkbox[anonid="highlight"] {
+    display: none !important;
+  }
+}
+
+/* ------------------- Hide "Match Case" ------------------- */
+@media -moz-pref("uc.blackglass.findbar.hide-case-sensitive") {
+  .findbar-case-sensitive,
+  checkbox[anonid="find-case-sensitive"] {
+    display: none !important;
+  }
+}
+
+/* ------------------- Hide "Whole Words" ------------------- */
+@media -moz-pref("uc.blackglass.findbar.hide-entire-word") {
+  .findbar-entire-word,
+  checkbox[anonid="find-entire-word"] {
+    display: none !important;
+  }
+}
+
 /* ------------------- Hide "Match Diacritics" ------------------- */
 @media -moz-pref("uc.blackglass.findbar.hide-diacritics") {
   /* Hide the "Match Diacritics" checkbox cleanly without layout overhead */

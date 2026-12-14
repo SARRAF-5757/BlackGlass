@@ -9,8 +9,7 @@
     "label": "*Made for the unified sidebar on the right, in dark mode. Some settings need a page reload or browser restart to apply.*",
     "margin": "0 0 8px 0"
   },
-
-  { "type": "separator", "label": "Tabs" },
+  {"type": "separator", "label": "Tabs"},
   {
     "type": "checkbox",
     "property": "uc.blackglass.tabs.glass",
@@ -33,10 +32,9 @@
     "type": "checkbox",
     "property": "uc.blackglass.tabs.newtab-button",
     "label": "Glass hover effect on the New Tab button",
-    "defaultValue": false
+    "defaultValue": true
   },
-
-  { "type": "separator", "label": "Folders & Tab Groups" },
+  {"type": "separator", "label": "Folders & Tab Groups"},
   {
     "type": "checkbox",
     "property": "uc.blackglass.folders.cards",
@@ -61,8 +59,7 @@
     "label": "Indent nested subfolders",
     "defaultValue": true
   },
-
-  { "type": "separator", "label": "URL Bar" },
+  {"type": "separator", "label": "URL Bar"},
   {
     "type": "checkbox",
     "property": "uc.blackglass.urlbar.centered",
@@ -79,16 +76,15 @@
     "type": "checkbox",
     "property": "uc.blackglass.urlbar.hide-containers-icon",
     "label": "Hide the Firefox Multi-Account Containers icon",
-    "defaultValue": true
+    "defaultValue": false
   },
   {
     "type": "checkbox",
     "property": "uc.blackglass.urlbar.glass",
     "label": "Dark glass URL bar background",
-    "defaultValue": false
+    "defaultValue": true
   },
-
-  { "type": "separator", "label": "Sidebar" },
+  {"type": "separator", "label": "Sidebar"},
   {
     "type": "checkbox",
     "property": "uc.blackglass.sidebar.hide-nav-buttons",
@@ -101,8 +97,7 @@
     "label": "Auto-hide the buttons above the URL bar (show them on hover)",
     "defaultValue": false
   },
-
-  { "type": "separator", "label": "Find Bar" },
+  {"type": "separator", "label": "Find Bar"},
   {
     "type": "checkbox",
     "property": "uc.blackglass.findbar.floating",
@@ -111,12 +106,29 @@
   },
   {
     "type": "checkbox",
+    "property": "uc.blackglass.findbar.hide-highlight",
+    "label": "Hide the \"Highlight All\" checkbox",
+    "defaultValue": false
+  },
+  {
+    "type": "checkbox",
+    "property": "uc.blackglass.findbar.hide-case-sensitive",
+    "label": "Hide the \"Match Case\" checkbox",
+    "defaultValue": false
+  },
+  {
+    "type": "checkbox",
+    "property": "uc.blackglass.findbar.hide-entire-word",
+    "label": "Hide the \"Whole Words\" checkbox",
+    "defaultValue": false
+  },
+  {
+    "type": "checkbox",
     "property": "uc.blackglass.findbar.hide-diacritics",
     "label": "Hide the \"Match Diacritics\" checkbox",
     "defaultValue": true
   },
-
-  { "type": "separator", "label": "Glance" },
+  {"type": "separator", "label": "Glance"},
   {
     "type": "checkbox",
     "property": "uc.blackglass.glance.right",
@@ -129,32 +141,24 @@
     "label": "Fade the Glance buttons until you hover them",
     "defaultValue": false
   },
-
-  { "type": "separator", "label": "Extensions" },
+  {"type": "separator", "label": "Extensions"},
   {
     "type": "checkbox",
     "property": "uc.blackglass.extensions.custom-icons",
     "label": "Custom icons for Dark Reader, Zen Internet, Transparent Zen and Bitwarden",
     "defaultValue": true
   },
-  {
-    "type": "checkbox",
-    "property": "uc.blackglass.extensions.overflow-glass",
-    "label": "Glass backgrounds in the extensions menu",
-    "defaultValue": false
-  },
-
-  { "type": "separator", "label": "Pages" },
+  {"type": "separator", "label": "Pages"},
   {
     "type": "checkbox",
     "property": "uc.blackglass.content.transparent-settings",
-    "label": "Transparent settings pages (about:preferences, about:addons, about:config and more)",
-    "defaultValue": false
+    "label": "Transparent settings pages",
+    "defaultValue": true
   },
   {
     "type": "checkbox",
     "property": "uc.blackglass.content.better-pdf",
-    "label": "Nicer PDF viewer",
-    "defaultValue": false
+    "label": "Transparent PDF viewer",
+    "defaultValue": true
   }
 ]
