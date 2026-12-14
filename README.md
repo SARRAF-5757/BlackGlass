@@ -2,7 +2,7 @@
 
 ![main](https://raw.githubusercontent.com/SARRAF-5757/BlackGlass/main/.github/readme-images/BlackGlass.png)
 
-## Nicer PDF Viewer
+## Transparent PDF Viewer
 
 ![pdf image](https://raw.githubusercontent.com/SARRAF-5757/BlackGlass/main/.github/readme-images/BG_PDF.png)
 
@@ -42,11 +42,43 @@ This is not a complete skin. I personally use (well-maintained) zen mods and fee
 # To Replicate
 
 1. Install [Sine](https://github.com/CosmoCreeper/Sine)
-2. Go to the mods tab in your browser's settings
-3. In the box under "or, add your own locally from a GitHub repo.", type in `SARRAF-5757/BlackGlass` and hit install
-4. Get mods mentioned in the [Dependencies](https://github.com/SARRAF-5757/BlackGlass?tab=readme-ov-file#dependencies) Section, especially Transparent zen and apply the following settings in the mod settings page (the empty tab image I used is [this](https://github.com/SARRAF-5757/BlackGlass/blob/main/BlackGlass/images/zen_logo.png?raw=true))
-   ![Transparent Zen Settings](https://github.com/SARRAF-5757/BlackGlass/blob/main/Images/Transparent%20Zen%20Settings.png?raw=true)
-5. Enjoy!
+2. Go to the Sine mods tab in your browser's settings
+3. Search for **BlackGlass** in the marketplace and install it (or, in the box under "or, add your own locally from a GitHub repo.", type in `SARRAF-5757/BlackGlass` and hit install)
+4. Click the settings button on the BlackGlass mod card to turn features on or off
+5. Get mods mentioned in the [Dependencies](#dependencies) section, especially Transparent Zen, and apply the following settings in the mod settings page (the empty tab image I used is [this](https://github.com/SARRAF-5757/BlackGlass/blob/main/BlackGlass/images/zen_logo.png?raw=true))
+   ![Transparent Zen Settings](https://raw.githubusercontent.com/SARRAF-5757/BlackGlass/main/.github/readme-images/Transparent_Zen%20Settings.png)
+6. Enjoy!
+
+# Settings
+
+Every feature has its own toggle in the Sine settings dialog. Features marked *off* are opt-in.
+
+| Section | Setting | Default |
+| --- | --- | --- |
+| Tabs | Dark glass backgrounds on hovered and selected tabs | on |
+| Tabs | Dark glass backgrounds on Essentials | on |
+| Tabs | Dim icons of unloaded tabs | on |
+| Tabs | Glass hover effect on the New Tab button | on |
+| Folders | Card background behind open folders | on |
+| Folders | Glass background on folder and tab group labels | on |
+| Folders | Vertical tree line next to tab groups | on |
+| Folders | Indent nested subfolders | on |
+| URL Bar | Center the URL bar text | on |
+| URL Bar | Hide top sites until you start typing | on |
+| URL Bar | Hide the Firefox Multi-Account Containers icon | off |
+| URL Bar | Dark glass URL bar background | on |
+| Sidebar | Hide the back and forward buttons | on |
+| Sidebar | Auto-hide the buttons above the URL bar | off |
+| Find Bar | Floating glass find bar in the bottom right corner | on |
+| Find Bar | Hide the "Highlight All" checkbox | off |
+| Find Bar | Hide the "Match Case" checkbox | off |
+| Find Bar | Hide the "Whole Words" checkbox | off |
+| Find Bar | Hide the "Match Diacritics" checkbox | on |
+| Glance | Move the Glance buttons to the right | off |
+| Glance | Fade the Glance buttons until you hover them | off |
+| Extensions | Custom icons for Dark Reader, Zen Internet, Transparent Zen and Bitwarden | on |
+| Pages | Transparent settings pages | on |
+| Pages | Transparent PDF viewer | on |
 
 # To-Do
 
